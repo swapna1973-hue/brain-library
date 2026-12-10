@@ -1,0 +1,40 @@
+# Publishes the Evidence Library to swapnavaidya.com/brain/library/ every time
+# something is merged into main (for example, an approved monthly review).
+name: Publish library to website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}   # lets you re-run it by hand from the Actions tab
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    env:
+      FTP_SERVER: ${{ secrets.FTP_SERVER }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the library page
+        run: |
+          pip install markdown pyyaml
+          python scripts/build_site.py
+
+      - name: Upload to GoDaddy
+        if: env.FTP_SERVER != ''
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ftps
+          local-dir: ./_site/
+          server-dir: ./
+
+      - name: Note if upload was skipped
+        if: env.FTP_SERVER == ''
+        run: echo "FTP secrets are not set yet, so the page was built but not uploaded."
