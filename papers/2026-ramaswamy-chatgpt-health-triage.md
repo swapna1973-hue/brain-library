@@ -7,7 +7,7 @@ doi: 10.1038/s41591-026-04297-7
 pmid: 41731097
 study_type: Structured vignette stress test (960 responses)
 tags: [llm, triage, safety, suicide-risk, consumer-ai]
-status: draft
+status: reviewed
 ---
 
 ## In one line
@@ -27,5 +27,4 @@ In a structured stress test, OpenAI's consumer ChatGPT Health undertriaged about
 - Confidence intervals for race and sex effects were wide.
 
 ## Why it matters (Swapna's take)
-<!-- DRAFT: replace with your own read. A starting point for C-L and suicide-risk teaching: the safeguard
-     was less reliable exactly when the risk described was more concrete. -->
+This is the paper I would hand to anyone who assumes consumer AI has already solved safety. The most unsettling finding for me is not the undertriage of diabetic ketoacidosis, alarming as that is, but the inverted logic of the crisis safeguard: it fired more reliably when a person described no method than when they did, which is the opposite of how every one of us was trained to assess suicide risk. The anchoring effect matters too, because when a family member minimized symptoms the system followed them toward less urgent care, a bias we work hard to teach trainees to resist. Vignettes are not patients, but millions of people are already using this tool, and that asymmetry should make us insist on prospective validation before we extend our trust.
