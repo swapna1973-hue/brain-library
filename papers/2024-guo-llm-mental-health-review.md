@@ -7,7 +7,7 @@ doi: 10.2196/57400
 pmid: 39423368
 study_type: Systematic review (PRISMA; 40 studies, 2017 to April 2024)
 tags: [llm, systematic-review, safety, ethics]
-status: draft
+status: reviewed
 ---
 
 ## In one line
@@ -26,4 +26,4 @@ A PRISMA systematic review across MEDLINE, IEEE Xplore, Scopus, JMIR and ACM cov
 - Heterogeneous studies, so there is no pooled effect estimate.
 
 ## Why it matters (Swapna's take)
-<!-- DRAFT: replace with your own read. -->
+I find this review useful less for its conclusions than for its candor: even authors broadly optimistic about large language models concluded that, as of 2024, the clinical risks may outweigh the benefits, citing hallucination, inconsistent output and the absence of any benchmarked ethical framework. What strikes me as a consultation-liaison psychiatrist is how rarely clinicians appear as co-designers in this literature; most of these tools were evaluated on text datasets rather than in real clinical encounters, which is precisely where the consequences of error land. Read it as a map of the open problems rather than a verdict, keeping in mind that the field has moved quickly since its April 2024 cutoff.

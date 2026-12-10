@@ -7,7 +7,7 @@ doi: 10.1056/AIoa2400802
 pmid: 42932588
 study_type: Randomized controlled trial (vs waitlist)
 tags: [ai-therapy, rct, depression, anxiety, eating-disorders]
-status: draft
+status: reviewed
 ---
 
 ## In one line
@@ -26,5 +26,4 @@ The first RCT of a fully generative-AI therapy chatbot (Therabot) found meaningf
 - Developed and tested by the same academic team.
 
 ## Why it matters (Swapna's take)
-<!-- DRAFT: replace with your own read. A starting point: promising signal, but a waitlist comparison
-     says little about how it stacks up against real care, or how safely it handles crisis. -->
+The effect sizes here are genuinely striking, and I don't want to wave them away, but a waitlist comparison tells us that something beats nothing, not that a chatbot rivals a clinician. What I most want to know, and what this trial cannot tell us, is how Therabot behaved in the moments that matter most: when a participant disclosed suicidal thinking, or when an eating-disorder trajectory turned dangerous. The finding that users rated the therapeutic alliance as comparable to that with a human therapist deserves careful scrutiny rather than celebration. Alliance is protective in human care, but an alliance with a system designed to keep people engaged could just as easily foster dependence, and that is a question the next trial, ideally with an active comparator and longer follow-up, needs to answer.
