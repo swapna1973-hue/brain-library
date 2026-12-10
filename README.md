@@ -13,5 +13,6 @@ Copy [`TEMPLATE.md`](TEMPLATE.md) to start a new note.
 ## Papers
 | Year | Paper | Tags |
 |---|---|---|
+| 2026 | [ChatGPT Health triage stress test](papers/2026-ramaswamy-chatgpt-health-triage.md) | llm, triage, safety, suicide-risk |
 | 2025 | [Randomized trial of a generative AI therapy chatbot (Therabot)](papers/2025-heinz-therabot-rct.md) | ai-therapy, rct, depression, anxiety |
 | 2024 | [LLMs for mental health applications: systematic review](papers/2024-guo-llm-mental-health-review.md) | llm, systematic-review, safety |
